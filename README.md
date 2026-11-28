@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hten-logo.png" alt="HTEN — Hyper TeN programming language logo" width="440" />
+<img src="hten-logo.png" alt="HTEN — Hyper TeN programming language logo" width="440" />
 
 <br><br>
 
