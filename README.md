@@ -41,11 +41,11 @@ We are building H10 around a simple idea: programming should have a clear identi
 H10 has its own syntax conventions and language identity. Its commands use the `ten.` prefix, blocks use braces, and `.h10` is the source-file extension.
 
 ```h10
-ten.P="Hello, World!";
+ten.P"Hello, World!"
 
 ten.user{str int}=ten.I("Enter name,age");
 
-ten.P="/user";
+ten.P="(user)";
 ```
 
 The example illustrates the intended H10 syntax. Language features are being implemented and validated milestone by milestone.
